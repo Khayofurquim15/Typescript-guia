@@ -1,0 +1,21 @@
+{
+  "name": "typescript-guia",
+  "version": "1.0.0",
+  "description": "fundamentos basicos do TypeScript para migrar para o React",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Khayofurquim15/Typescript-guia.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Khayofurquim15/Typescript-guia/issues"
+  },
+  "homepage": "https://github.com/Khayofurquim15/Typescript-guia#readme"
+}
