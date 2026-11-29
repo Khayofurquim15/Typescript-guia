@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/Khayofurquim15/Typescript-guia/issues"
   },
-  "homepage": "https://github.com/Khayofurquim15/Typescript-guia#readme"
+  "homepage": "https://github.com/Khayofurquim15/Typescript-guia#readme",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
 }
