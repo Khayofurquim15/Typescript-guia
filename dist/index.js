@@ -26,5 +26,5 @@ var Direction;
 const direction = Direction.up;
 console.log(pessoa);
 console.log('tudo certo...');
-// 1-compile npx tsc // 2-execute node dist/index.js //
+// 1-compile npx tsc // 2-execute node dist/index.js // 
 //# sourceMappingURL=index.js.map
