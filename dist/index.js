@@ -24,5 +24,7 @@ var Direction;
     Direction[Direction["down"] = 2] = "down";
 })(Direction || (Direction = {}));
 const direction = Direction.up;
-console.log('tudo saindo');
+console.log(pessoa);
+console.log('tudo certo...');
+// 1-compile npx tsc // 2-execute node dist/index.js //
 //# sourceMappingURL=index.js.map
